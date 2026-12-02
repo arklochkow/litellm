@@ -145,3 +145,7 @@ Before implementing:
 Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, simplify
 
 Before requesting maintainer review, verify the current PR tip passes required CI and code coverage and has acceptable reviews from the review bots on the PR, such as Veria and Bugbot. Inspect warnings and findings, fix actionable issues, and rerun the affected checks and reviewers after changes. Record evidence for any false positive or unavailable review. Never treat a pending or missing bot result as a pass. Do not lower coverage thresholds or raise `ANY_CAPS` to satisfy a check
+
+## README must list every fork change
+
+This repository is a fork of BerriAI/litellm. `README.md` must always list every change the fork makes relative to upstream, in the section "Отличия от оригинального проекта". When you add, change or remove something upstream does not have, update that section in the same commit and PR. A fork change that is missing from the README is incomplete, even when the code and tests pass.
